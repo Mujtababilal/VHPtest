@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | Vortex Hydro Power</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/global.css">
+    <link rel="stylesheet" href="css/layout.css">
+    <link rel="stylesheet" href="css/components.css">
+</head>
+
+<body>
+
+    <div class="vhe-loader" id="vheLoader">
+        <div class="vhe-loader-logo">
+            <span class="vhe-letter">Vortex</span>
+            <span class="vhe-letter">Hydro</span>
+            <span class="vhe-letter">Power</span>
+        </div>
+    </div>
+
+    <header class="site-header" id="mainHeader">
+        <div class="container nav-container">
+            <a href="index.html" class="brand-logo">
+                <span class="brand-text">Vortex Hydro Power</span>
+            </a>
+
+            <nav class="main-nav" aria-label="Primary Navigation">
+                <ul class="nav-list">
+                    <li><a href="index.html" class="nav-link active">Home</a></li>
+                    <li><a href="TheTeam.html" class="nav-link">The Team</a></li>
+                    <li><a href="gallery.html" class="nav-link">Gallery</a></li>
+                    <li><a href="market.html" class="nav-link">The Market</a></li>
+                    <li><a href="presentations.html" class="nav-link">Presentations</a></li>
+                    <li><a href="publications.html" class="nav-link">Publications</a></li>
+                </ul>
+            </nav>
+
+            <div class="nav-cta">
+                <a href="contact.html" class="btn btn-header">Contact Us</a>
+            </div>
+
+            <button class="mobile-toggle" aria-label="Open Mobile Menu">
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+            </button>
+        </div>
+    </header>
+
+    <main style="padding-top: 100px;">
+        <section
+            style="position: relative; width: 100%; padding: 8rem 0 5rem 0; overflow: hidden; margin-bottom: 5rem;">
+
+            <video autoplay loop muted playsinline
+                style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; object-fit: cover; filter: blur(8px); transform: scale(1.05); z-index: 1;">
+                <source src="assets/videos/ocean.mp4" type="video/mp4">
+            </video>
+
+            <div
+                style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; background-color: rgba(13, 43, 29, 0.85); z-index: 2;">
+            </div>
+
+            <div class="container reveal-up" style="position: relative; z-index: 3;">
+                <h1
+                    style="font-size: var(--fs-h1); color: var(--color-bg-stark); margin-bottom: 1rem; letter-spacing: -0.04em;">
+                    Contact Us.</h1>
+
+                <p
+                    style="font-size: 1.25rem; color: var(--color-bg-stark); line-height: 1.6; max-width: 800px; opacity: 0.9;">
+                    Let's start a conversation about the future of renewable energy.
+                </p>
+
+                <div style="width: 100%; height: 1px; background-color: rgba(244, 244, 240, 0.2); margin-top: 4rem;">
+                </div>
+            </div>
+        </section>
+
+        <section class="contact-showcase container">
+            <div class="contact-info-col reveal-up">
+                <div class="contact-details">
+                    <p><strong>Email:</strong><br>Contact@Vortexhydropower.us</p>
+                    <p><strong>Phone:</strong><br>+1 (734) 223-4223</p>
+                    <p><strong>Corporate Office:</strong><br>2350 Washtenaw Avenue, Suite 26, Ann Arbor, MI 48104, U.S.
+                    </p>
+                </div>
+            </div>
+
+            <div class="contact-form-card reveal-up stagger-1">
+
+
+                <form action="https://formsubmit.co/Contact@vortexhydropower.com" method="POST">
+
+                    <input type="hidden" name="_cc" value="michaelb@umich.edu">
+
+                    <input type="hidden" name="_subject" value="New Lead: Vortex Hydro Power Website">
+
+                    <input type="hidden" name="_captcha" value="false">
+
+                    <input type="hidden" name="_next" value="https://vortexhydropower.us/contact.html">
+
+
+                    <div class="form-row">
+                        <input type="email" name="email" placeholder="Email*" required>
+                        <input type="text" name="name" placeholder="Name*" required>
+                    </div>
+                    <div class="form-row">
+                        <input type="text" name="country" placeholder="Country*" required>
+                        <input type="tel" name="phone" placeholder="Contact number">
+                    </div>
+                    <div class="form-row">
+                        <input type="text" name="company" placeholder="Company">
+                        <input type="text" name="job_title" placeholder="Job title">
+                    </div>
+                    <div class="form-row" style="grid-template-columns: 1fr;">
+                        <input type="url" name="website" placeholder="Website">
+                    </div>
+
+                    <div class="checkbox-group" style="margin-top: 2rem; margin-bottom: 2rem;">
+                        <p style="margin-bottom: 1rem; color: var(--color-text-main); font-weight: 600;">I am interested
+                            in:</p>
+                        <div style="display: flex; flex-wrap: wrap; gap: 1rem;">
+                            <label class="custom-checkbox-label">
+                                <input type="checkbox" name="interest" value="general">
+                                <span class="custom-checkbox"></span> General info
+                            </label>
+                            <label class="custom-checkbox-label">
+                                <input type="checkbox" name="interest" value="buyer">
+                                <span class="custom-checkbox"></span> Buyer
+                            </label>
+                            <label class="custom-checkbox-label">
+                                <input type="checkbox" name="interest" value="investor">
+                                <span class="custom-checkbox"></span> Investor
+                            </label>
+                            <label class="custom-checkbox-label">
+                                <input type="checkbox" name="interest" value="distributor">
+                                <span class="custom-checkbox"></span> Distributor
+                            </label>
+                            <label class="custom-checkbox-label">
+                                <input type="checkbox" name="interest" value="partner">
+                                <span class="custom-checkbox"></span> Partner
+                            </label>
+                            <label class="custom-checkbox-label">
+                                <input type="checkbox" name="interest" value="press">
+                                <span class="custom-checkbox"></span> Press
+                            </label>
+                            <label class="custom-checkbox-label">
+                                <input type="checkbox" name="interest" value="supplier">
+                                <span class="custom-checkbox"></span> Supplier
+                            </label>
+                        </div>
+                    </div>
+
+                    <div class="form-row" style="grid-template-columns: 1fr;">
+                        <textarea name="message" placeholder="Type message*" rows="4" required></textarea>
+                    </div>
+
+                    <div class="gdpr-checkbox" style="margin-bottom: 3rem;">
+                        <label class="custom-checkbox-label" style="align-items: flex-start;">
+                            <input type="checkbox" name="gdpr" required>
+                            <span class="custom-checkbox" style="margin-top: 4px;"></span>
+                            <span style="font-size: 0.9rem; line-height: 1.5;">According to our Privacy Policy and the
+                                GDPR, I explicitly allow Vortex Hydro Power to keep my contact information and reach me
+                                by email or by other means.</span>
+                        </label>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary magnetic" data-strength="20">Submit</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-grid">
+
+                <div class="footer-brand reveal-up">
+                    <span class="brand-text" style="color: var(--color-bg-stark); font-size: 1.618rem;">Vortex Hydro
+                        Energy</span>
+                    <p>Pioneering marine renewable energy research through biomimetic VIVACE technology.</p>
+                </div>
+
+                <div class="footer-links reveal-up stagger-1">
+                    <h4>Company</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="TheTeam.html">The Team</a></li>
+                        <li><a href="gallery.html">Gallery</a></li>
+                        <li><a href="market.html">The Market</a></li>
+                        <li><a href="presentations.html">Presentations</a></li>
+                        <li><a href="publications.html">Publications</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-contact reveal-up stagger-2">
+                    <h4>Contact Us</h4>
+                    <p>Contact@Vortexhydropower.us</p>
+                    <p>+1 (734) 223-4223</p>
+                    <a href="contact.html"
+                        style="margin-top: 2rem; display: inline-block; font-weight: 600; text-transform: uppercase; font-size: 1.125rem; color: var(--color-bg-stark); position: relative; padding-bottom: 0.25rem;">Get
+                        in Touch →</a>
+                </div>
+
+            </div>
+
+            <div class="footer-bottom reveal-up">
+                <div class="copyright-group" style="display: flex; flex-direction: column; gap: 0.5rem;">
+                    <p style="margin: 0;">&copy; 2021 - to date Vortex Hydro Power, LLC</p>
+                    <p style="margin: 0;">&copy; 2013 - 2020 Vortex Hydro Energy, Inc</p>
+                </div>
+
+                <p style="opacity: 100%; font-weight: 100%; margin-top: 1px; align-self: flex-end;">Powered By NOIR
+                    Global.
+                </p>
+            </div>
+    </footer>
+
+    <script src="script.js"></script>
+
+    <script>
+        document.addEventListener("DOMContentLoaded", function () {
+            // 1. Check the URL for any parameters
+            const urlParams = new URLSearchParams(window.location.search);
+
+            // 2. Look specifically for the 'msg' parameter we created
+            const prefillMessage = urlParams.get('msg');
+
+            // 3. If it exists, find the text box and drop the message inside!
+            if (prefillMessage) {
+                const messageBox = document.querySelector('textarea[name="message"]');
+                if (messageBox) {
+                    messageBox.value = prefillMessage;
+
+                    // Optional: Highlight the box briefly so the user notices it's filled
+                    messageBox.style.transition = "background-color 0.5s ease";
+                    messageBox.style.backgroundColor = "rgba(13, 43, 29, 0.05)";
+                    setTimeout(() => {
+                        messageBox.style.backgroundColor = "transparent";
+                    }, 1000);
+                }
+            }
+        });
+    </script>
+
+</body>
+
+</html>

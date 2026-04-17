@@ -1,0 +1,896 @@
+/* ==========================================================================
+   1. VORTEX CORPORATE VARIABLES
+   ========================================================================== */
+:root {
+    --color-navy: #0A2540;     
+    --color-cyan: #00D2FF;     
+    --color-bg: #F6F9FC;       
+    --color-text: #333B4D;     
+    --color-white: #FFFFFF;
+    
+    --font-primary: 'Inter', sans-serif; 
+    --transition-speed: 0.3s;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: var(--font-primary);
+    color: var(--color-text);
+    background-color: var(--color-bg);
+    -webkit-font-smoothing: antialiased;
+}
+
+/* ==========================================================================
+   2. HEADER & NAVIGATION 
+   ========================================================================== */
+.site-header {
+    background-color: var(--color-white);
+    box-shadow: 0 4px 12px rgba(10, 37, 64, 0.08); 
+    position: sticky;
+    top: 0;
+    z-index: 1000; 
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 2rem;
+}
+
+.nav-container {
+    display: flex;
+    justify-content: space-between; 
+    align-items: center; 
+    height: 90px;
+}
+
+.brand-logo {
+    text-decoration: none;
+}
+
+.brand-text {
+    font-size: 1.5rem;
+    font-weight: 800;
+    color: var(--color-navy);
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.main-nav .nav-list {
+    display: flex;
+    gap: 2.5rem; 
+    list-style: none;
+}
+
+.nav-link {
+    text-decoration: none;
+    color: var(--color-text);
+    font-weight: 600;
+    font-size: 1rem;
+    transition: color var(--transition-speed) ease;
+    position: relative;
+}
+
+.nav-link:hover, 
+.nav-link.active {
+    color: var(--color-cyan);
+}
+
+.nav-link::after {
+    content: '';
+    position: absolute;
+    bottom: -5px;
+    left: 0;
+    width: 0%;
+    height: 2px;
+    background-color: var(--color-cyan);
+    transition: width var(--transition-speed) ease;
+}
+
+.nav-link:hover::after, 
+.nav-link.active::after {
+    width: 100%;
+}
+
+.btn {
+    display: inline-block;
+    padding: 0.75rem 1.5rem;
+    border-radius: 4px;
+    text-decoration: none;
+    font-weight: 600;
+    transition: all var(--transition-speed) ease;
+    cursor: pointer;
+    white-space: nowrap; /* Stops "Contact Us" from wrapping to two lines */
+}
+
+.btn-primary {
+    background-color: var(--color-navy);
+    color: var(--color-white);
+    border: 2px solid var(--color-navy);
+}
+
+.btn-primary:hover {
+    background-color: var(--color-cyan);
+    border-color: var(--color-cyan);
+    color: var(--color-navy);
+}
+
+/* ==========================================================================
+   3. HERO SECTION
+   ========================================================================== */
+
+.hero {
+    /* The dark overlay gradient + the background image */
+    background: linear-gradient(
+        rgba(10, 37, 64, 0.75), /* 75% opaque dark navy */
+        rgba(0, 31, 63, 0.85)
+    ), 
+    url('https://images.unsplash.com/photo-1551244072-5d12893278ab?auto=format&fit=crop&w=1920&q=80') center center / cover no-repeat;
+    
+    color: var(--color-white);
+    padding: 120px 0;
+    min-height: 80vh; 
+    display: flex;
+    align-items: center; 
+}
+
+.hero-content {
+    max-width: 800px; /* Prevents the text from stretching too wide and becoming hard to read */
+}
+
+.hero h1 {
+    font-size: 3.5rem;
+    font-weight: 800;
+    line-height: 1.1;
+    margin-bottom: 1.5rem;
+    color: var(--color-white);
+    letter-spacing: -1px;
+}
+
+.hero p {
+    font-size: 1.25rem;
+    line-height: 1.6;
+    margin-bottom: 2.5rem;
+    color: #D1E8FF; /* A soft, light blue so it's easier to read against the dark background */
+}
+
+/* Button Layout inside the Hero */
+.hero-buttons {
+    display: flex;
+    gap: 1rem;
+}
+
+/* Secondary Transparent Button */
+.btn-secondary {
+    background-color: transparent;
+    color: var(--color-white);
+    border: 2px solid var(--color-white);
+}
+
+.btn-secondary:hover {
+    background-color: var(--color-white);
+    color: var(--color-navy);
+}
+
+/* ==========================================================================
+   4. UTILITIES & TYPOGRAPHY
+   ========================================================================== */
+.section-padding {
+    padding: 6rem 0; /* Creates consistent breathing room above and below sections */
+}
+
+.bg-light {
+    background-color: var(--color-bg);
+}
+
+.text-center {
+    text-align: center;
+}
+
+.section-header {
+    max-width: 700px;
+    margin: 0 auto 3.5rem auto; /* Centers the header and pushes content below it */
+}
+
+.section-header h2 {
+    font-size: 2.5rem;
+    color: var(--color-navy);
+    margin-bottom: 1rem;
+    font-weight: 800;
+}
+
+.subtitle {
+    font-size: 1.125rem;
+    color: var(--color-text);
+    opacity: 0.8;
+}
+
+/* ==========================================================================
+   5. FEATURES GRID (Problem vs Solution)
+   ========================================================================== */
+.features-grid {
+    display: grid;
+    /* This tells the grid to make two columns that each take up 1 fraction (1fr) of the space */
+    grid-template-columns: 1fr 1fr; 
+    gap: 2.5rem; /* The space between the two cards */
+}
+
+.feature-card {
+    background-color: var(--color-white);
+    padding: 3rem 2.5rem;
+    border-radius: 8px;
+    /* A very soft, corporate drop shadow */
+    box-shadow: 0 10px 30px rgba(10, 37, 64, 0.05); 
+    border-top: 4px solid var(--color-text); 
+    transition: transform var(--transition-speed) ease;
+}
+
+.feature-card:hover {
+    transform: translateY(-5px); /* Gives a premium "lift" effect when hovered */
+}
+
+/* Emphasize the Solution card with our brand cyan */
+.highlight-card {
+    border-top-color: var(--color-cyan); 
+}
+
+.card-icon {
+    font-size: 2.5rem;
+    margin-bottom: 1.5rem;
+}
+
+.feature-card h3 {
+    font-size: 1.5rem;
+    color: var(--color-navy);
+    margin-bottom: 1rem;
+}
+
+.feature-card p {
+    line-height: 1.7;
+    color: var(--color-text);
+}
+/* ==========================================================================
+   5b. VIVACE FEATURE SPLIT SECTION
+   ========================================================================== */
+.vivace-feature-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr; /* Two equal columns */
+    gap: 4rem;
+    align-items: center; /* Vertically centers the image with the text */
+}
+
+/* Image Styling */
+.vivace-image-wrapper {
+    position: relative;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 20px 40px rgba(10, 37, 64, 0.15); /* A premium, deep shadow */
+}
+
+.vivace-img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.image-caption {
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    background-color: #FFD700; /* Matching the yellow from your image */
+    color: var(--color-navy);
+    font-weight: 800;
+    padding: 0.5rem 1rem;
+    font-size: 1.2rem;
+    letter-spacing: 1px;
+}
+
+/* Text Content Styling */
+.vivace-content h2 {
+    font-size: 2.5rem;
+    margin-bottom: 1.5rem;
+}
+
+.lead-text {
+    font-size: 1.15rem;
+    color: var(--color-navy);
+}
+
+.feature-list {
+    margin: 1.5rem 0;
+    padding-left: 1.5rem;
+}
+
+.feature-list li {
+    margin-bottom: 0.75rem;
+    position: relative;
+    list-style-type: square;
+    color: var(--color-text);
+}
+
+.feature-list strong {
+    color: var(--color-navy);
+}
+
+/* Publication Call-out Box */
+.publication-callout {
+    margin-top: 2.5rem;
+    padding: 1.5rem;
+    background-color: var(--color-bg);
+    border-left: 4px solid var(--color-cyan);
+    border-radius: 0 8px 8px 0;
+}
+
+.publication-callout h4 {
+    color: var(--color-navy);
+    margin-bottom: 0.5rem;
+    font-size: 1.1rem;
+}
+
+.publication-callout p {
+    font-size: 0.95rem;
+    margin-bottom: 1rem;
+}
+
+.text-link {
+    color: var(--color-cyan);
+    font-weight: 600;
+    text-decoration: none;
+    transition: color var(--transition-speed) ease;
+}
+
+.text-link:hover {
+    color: var(--color-navy);
+}
+
+/* ==========================================================================
+   6. VIVACE DEEP DIVE SECTION
+   ========================================================================== */
+/* ==========================================================================
+   6. VIVACE DEEP DIVE SECTION
+   ========================================================================== */
+.vivace-header-banner {
+    background-color: var(--color-navy);
+    padding: 1.5rem 2.5rem;
+    margin-bottom: 3rem;
+    border-radius: 4px;
+    box-shadow: 0 10px 20px rgba(10, 37, 64, 0.1);
+}
+
+.vivace-header-banner h2 {
+    color: var(--color-white);
+    margin: 0;
+    font-size: 2.2rem;
+    font-weight: 800;
+}
+
+/* Split Layout */
+.vivace-split-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 4rem;
+    align-items: start; /* Keeps everything locked to the top */
+}
+
+/* --- LEFT COLUMN: Images & Caption --- */
+.vivace-images-column {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem; /* The space between the images and the caption block */
+}
+
+.image-wrapper {
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 10px 20px rgba(10, 37, 64, 0.1);
+    display: flex;
+    height: fit-content;
+}
+
+.vivace-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.5s ease;
+}
+
+.image-wrapper:hover .vivace-img {
+    transform: scale(1.03);
+}
+
+.image-caption-block {
+    padding: 1.75rem;
+    background-color: #F8FAFC; 
+    border-top: 4px solid var(--color-navy); 
+    border-radius: 0 0 8px 8px; 
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.05);
+}
+
+.image-caption-block h4 {
+    color: var(--color-navy);
+    font-size: 1.15rem;
+    margin-bottom: 1rem;
+    font-weight: 800;
+    letter-spacing: 0.5px;
+}
+
+.image-caption-block p {
+    font-size: 0.95rem;
+    line-height: 1.7;
+    color: var(--color-text);
+    margin: 0;
+}
+
+/* --- RIGHT COLUMN: Engineering Text --- */
+.vivace-text-content {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between; /* Stretches the text to match the left column height */
+    height: 100%;
+}
+
+.vivace-text-content p {
+    margin-bottom: 0; 
+    color: var(--color-text);
+    line-height: 1.7;
+}
+
+.lead-text {
+    font-size: 1.15rem;
+    color: var(--color-navy);
+}
+
+.vivace-list {
+    margin: 1.5rem 0 1.5rem 1.5rem;
+}
+
+.vivace-list li {
+    margin-bottom: 0.5rem;
+    color: var(--color-text);
+}
+
+.vivace-list strong {
+    color: var(--color-navy);
+}
+
+.publication-box {
+    margin-top: 1.5rem;
+    padding: 1.5rem;
+    background-color: var(--color-bg);
+    border-left: 4px solid var(--color-cyan);
+    border-radius: 0 8px 8px 0;
+}
+
+.badge-cyan {
+    display: inline-block;
+    background-color: var(--color-cyan);
+    color: var(--color-navy);
+    font-weight: 800;
+    font-size: 0.85rem;
+    padding: 0.25rem 0.75rem;
+    border-radius: 50px;
+    margin-bottom: 1rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.publication-box p {
+    font-size: 0.95rem;
+    margin-bottom: 1rem;
+}
+
+/* ==========================================================================
+   6. TECHNOLOGY TEASER (3-Column Grid)
+   ========================================================================== */
+.grid-3-col {
+    display: grid;
+    /* This creates 3 equal columns automatically! */
+    grid-template-columns: repeat(3, 1fr); 
+    gap: 2rem;
+}
+
+.tech-card {
+    background-color: var(--color-white);
+    padding: 2.5rem 2rem;
+    border-radius: 8px;
+    border: 1px solid #E2E8F0; /* A clean, subtle border instead of a heavy shadow */
+    transition: all var(--transition-speed) ease;
+}
+
+/* Add a subtle brand-colored glow on hover */
+.tech-card:hover {
+    border-color: var(--color-cyan);
+    box-shadow: 0 10px 20px rgba(0, 210, 255, 0.1); 
+    transform: translateY(-3px);
+}
+
+.tech-card .card-icon {
+    font-size: 3rem;
+    margin-bottom: 1rem;
+}
+
+.tech-card h3 {
+    font-size: 1.25rem;
+    color: var(--color-navy);
+    margin-bottom: 1rem;
+    font-weight: 700;
+}
+
+.tech-card p {
+    color: var(--color-text);
+    font-size: 0.95rem;
+    line-height: 1.6;
+}
+
+/* ==========================================================================
+   7. RESEARCH FOCUS SECTION
+   ========================================================================== */
+
+.research-section {
+    /* The dark overlay gradient + the lab-test background image */
+    background: linear-gradient(
+        rgba(10, 37, 64, 0.85), /* 85% opaque dark navy overlay */
+        rgba(4, 18, 33, 0.90)
+    ), 
+    url('assets/images/labtest.jpg') center center / cover no-repeat;
+    
+    color: var(--color-white);
+    position: relative;
+}
+
+.research-header {
+    margin-bottom: 2rem;
+}
+
+.research-header h2 {
+    color: var(--color-white);
+    font-size: 2.5rem;
+    font-weight: 800;
+}
+
+/* The highlighted containment box with a new "Glassmorphism" effect */
+.research-card {
+    background-color: rgba(10, 37, 64, 0.4); /* Dark semi-transparent background */
+    backdrop-filter: blur(8px); /* Blurs the lab image directly behind the text box */
+    -webkit-backdrop-filter: blur(8px); /* For Safari support */
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-top: 4px solid var(--color-cyan);
+    border-radius: 8px;
+    padding: 3rem;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4);
+}
+
+/* ... keep your existing .research-paragraph CSS below here ... */
+
+/* The new single-paragraph styling */
+.research-paragraph {
+    font-size: 1.15rem;
+    line-height: 1.9; /* Generous line height makes dense academic text much easier to read */
+    color: #D1E8FF; /* Soft blue text to reduce eye strain against the dark background */
+    margin: 0;
+}
+
+/* ==========================================================================
+   7. CALL TO ACTION BANNER
+   ========================================================================== */
+.cta-banner {
+    background-color: var(--color-navy);
+    color: var(--color-white);
+}
+
+/* Override the default heading color for this dark section */
+.cta-banner h2 {
+    color: var(--color-white);
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+    font-weight: 800;
+}
+
+.cta-banner p {
+    font-size: 1.125rem;
+    margin-bottom: 2.5rem;
+    max-width: 600px;
+    margin-left: auto;
+    margin-right: auto;
+    color: #D1E8FF; /* Soft blue text for readability */
+}
+
+/* High-Visibility Accent Button for Dark Backgrounds */
+.btn-accent {
+    background-color: var(--color-cyan);
+    color: var(--color-navy);
+    border: 2px solid var(--color-cyan);
+}
+
+.btn-accent:hover {
+    background-color: transparent; /* Makes the button transparent on hover */
+    color: var(--color-cyan);
+}
+
+/* ==========================================================================
+   8. TESTING SECTION
+   ========================================================================== */
+.testing-content {
+    max-width: 1000px;
+    margin: 0 auto; /* Centers the content block under the banner */
+    padding: 1rem 0;
+}
+
+/* Styling for standard paragraphs inside these text blocks */
+.testing-content p {
+    font-size: 1.1rem;
+    line-height: 1.8;
+    color: var(--color-text);
+    margin-bottom: 1.5rem;
+}
+
+.testing-content .custom-list {
+    margin: 2rem 0 3rem 2rem;
+}
+
+.testing-content .custom-list li {
+    margin-bottom: 1.25rem;
+    color: var(--color-text);
+    font-size: 1.05rem;
+    line-height: 1.6;
+    list-style-type: square; /* Gives the list a rigid, engineering feel */
+}
+
+/* Colors the square bullet points Cyan */
+.testing-content .custom-list li::marker {
+    color: var(--color-cyan); 
+}
+
+.testing-content .custom-list strong {
+    color: var(--color-navy);
+    font-weight: 800;
+}
+
+/* The box for the technical parameters */
+.technical-params-box {
+    background-color: var(--color-white);
+    padding: 2rem;
+    border-left: 4px solid var(--color-navy);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+    border-radius: 0 8px 8px 0;
+}
+
+.technical-params-box p {
+    margin: 0;
+    font-size: 0.95rem;
+    color: var(--color-text);
+    line-height: 1.8;
+}
+
+/* ==========================================================================
+   8. FOOTER
+   ========================================================================== */
+.site-footer {
+    background-color: #051626; /* An ultra-dark Navy for the very bottom */
+    color: #A0B2C6; /* Muted cool-gray for the text so it isn't glaringly bright */
+    padding: 5rem 0 2rem 0;
+    font-size: 0.95rem;
+}
+
+.footer-grid {
+    display: grid;
+    /* This makes the first column (Brand) twice as wide as the other two */
+    grid-template-columns: 2fr 1fr 1fr; 
+    gap: 3rem;
+    margin-bottom: 4rem;
+}
+
+.footer-logo {
+    color: var(--color-white);
+    display: block;
+    margin-bottom: 1rem;
+    font-size: 1.25rem;
+}
+
+.footer-brand p {
+    line-height: 1.6;
+    max-width: 300px; /* Keeps the paragraph from getting too long */
+}
+
+.site-footer h4 {
+    color: var(--color-white);
+    font-size: 1.1rem;
+    margin-bottom: 1.5rem;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+}
+
+.footer-links ul {
+    list-style: none;
+}
+
+.footer-links li {
+    margin-bottom: 0.75rem;
+}
+
+.footer-links a {
+    color: #A0B2C6;
+    text-decoration: none;
+    transition: color var(--transition-speed) ease;
+}
+
+.footer-links a:hover {
+    color: var(--color-cyan);
+}
+
+.footer-contact p {
+    margin-bottom: 0.75rem;
+}
+
+/* An animated text link for getting in touch */
+.footer-link-btn {
+    display: inline-block;
+    margin-top: 1rem;
+    color: var(--color-cyan);
+    text-decoration: none;
+    font-weight: 600;
+    transition: transform var(--transition-speed) ease;
+}
+
+.footer-link-btn:hover {
+    transform: translateX(5px); /* Slides the arrow slightly to the right on hover */
+}
+
+/* The thin line separating the main footer from the copyright text */
+.footer-bottom {
+    border-top: 1px solid rgba(255, 255, 255, 0.1); /* 10% opacity white line */
+    padding-top: 2rem;
+    text-align: center;
+    font-size: 0.85rem;
+}
+
+/* ==========================================================================
+   9. RESPONSIVE DESIGN (Media Queries)
+   ========================================================================== */
+
+/* TABLET LAYOUT (Screens smaller than 992px) */
+@media (max-width: 992px) {
+    /* Reduce overall spacing */
+    .section-padding {
+        padding: 4rem 0;
+    }
+
+    /* Shrink the massive hero text slightly */
+    .hero h1 {
+        font-size: 2.8rem;
+    }
+
+    /* Convert the 3-column Footer into a 1-column stack */
+    .footer-grid {
+        grid-template-columns: 1fr;
+        gap: 2rem;
+    }
+}
+
+/* ==========================================================================
+   9. MILESTONE TABLE
+   ========================================================================== */
+.table-responsive {
+    width: 100%;
+    overflow-x: auto; /* Allows horizontal scrolling on tiny phone screens */
+    margin-top: 2.5rem;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08); /* Gives the table a lifted card feel */
+    border-radius: 8px;
+}
+
+.milestone-table {
+    width: 100%;
+    border-collapse: collapse; /* Removes double borders between cells */
+    background-color: var(--color-white);
+    text-align: left;
+    font-size: 0.95rem;
+}
+
+.milestone-table th, 
+.milestone-table td {
+    padding: 1.25rem 1.5rem;
+    border-bottom: 1px solid #E2E8F0; /* Soft gray dividing lines */
+}
+
+/* Header Styling */
+.milestone-table thead {
+    background-color: var(--color-navy);
+    color: var(--color-white);
+}
+
+.milestone-table th {
+    font-weight: 800;
+    letter-spacing: 0.5px;
+}
+
+/* Zebra Striping for readability */
+.milestone-table tbody tr:nth-child(even) {
+    background-color: #F8FAFC; /* Very light cool-gray */
+}
+
+/* Interactive Hover Effect */
+.milestone-table tbody tr:hover {
+    background-color: #F1F5F9; 
+    transition: background-color 0.2s ease;
+}
+
+.milestone-table td {
+    color: var(--color-text);
+    line-height: 1.5;
+}
+
+.milestone-table td strong {
+    color: var(--color-navy);
+}
+
+/* MOBILE LAYOUT (Screens smaller than 768px) */
+@media (max-width: 768px) {
+    .nav-container { height: 70px; }
+    .nav-cta { display: none; }
+    
+    /* 1. The Hidden Mobile Menu */
+    .main-nav .nav-list {
+        display: none; 
+        flex-direction: column;
+        position: absolute;
+        top: 70px;
+        left: 0;
+        width: 100%;
+        background-color: var(--color-white);
+        box-shadow: 0 10px 10px rgba(0,0,0,0.1);
+        padding: 2rem;
+        gap: 1.5rem;
+    }
+
+    /* 2. The class JavaScript adds to make it visible */
+    .main-nav .nav-list.active-menu {
+        display: flex;
+    }
+
+    /* 3. The Hamburger Button */
+    .mobile-toggle {
+        display: block;
+        background: transparent;
+        border: none;
+        cursor: pointer;
+        padding: 0.5rem;
+    }
+
+    .hamburger-line {
+        display: block;
+        width: 25px;
+        height: 3px;
+        margin: 5px auto;
+        background-color: var(--color-navy);
+        transition: all var(--transition-speed) ease;
+    }
+
+    /* 4. The classes JavaScript adds to animate the X */
+    .mobile-toggle.active-toggle .hamburger-line:nth-child(1) {
+        transform: translateY(8px) rotate(45deg);
+    }
+    .mobile-toggle.active-toggle .hamburger-line:nth-child(2) {
+        opacity: 0;
+    }
+    .mobile-toggle.active-toggle .hamburger-line:nth-child(3) {
+        transform: translateY(-8px) rotate(-45deg);
+    }
+
+    /* 5. Stacking the other layout grids */
+    .features-grid { grid-template-columns: 1fr; }
+    .grid-3-col { grid-template-columns: 1fr; }
+    .hero h1 { font-size: 2.2rem; }
+    .hero-buttons { flex-direction: column; }
+    .section-header h2 { font-size: 2rem; }
+
+    .vivace-split-grid { grid-template-columns: 1fr; gap: 2rem; }
+    .vivace-header-banner { padding: 1.25rem 1.5rem; }
+    .vivace-header-banner h2 { font-size: 1.8rem; }
+}
+

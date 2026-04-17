@@ -1,0 +1,787 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vortex Hydro Energy | Marine Renewable Research</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/global.css">
+    <link rel="stylesheet" href="css/layout.css">
+    <link rel="stylesheet" href="css/components.css">
+</head>
+
+<body>
+
+    <div class="vhe-loader" id="vheLoader">
+        <div class="vhe-loader-logo">
+            <span class="vhe-letter">Vortex</span>
+            <span class="vhe-letter">Hydro</span>
+            <span class="vhe-letter">Power</span>
+        </div>
+    </div>
+
+    <header class="site-header" id="mainHeader">
+        <div class="container nav-container">
+            <a href="index.html" class="brand-logo">
+                <span class="brand-text">Vortex Hydro Power</span>
+            </a>
+
+            <nav class="main-nav" aria-label="Primary Navigation">
+                <ul class="nav-list">
+                    <li class="nav-item-dropdown">
+                        <a href="index.html" class="nav-link active">Home <span class="dropdown-arrow">▼</span></a>
+
+                        <ul class="dropdown-menu">
+                            <li><a href="#rethinking" class="dropdown-link">Rethinking Marine Energy</a></li>
+                            <li><a href="#vivace" class="dropdown-link">The VIVACE Converter</a></li>
+                            <li><a href="#how-it-works" class="dropdown-link">How It Works</a></li>
+                            <li><a href="#physics" class="dropdown-link">Underlying Physics</a></li>
+                            <li><a href="#testing" class="dropdown-link">Testing & Education</a></li>
+                            <li><a href="#education" class="dropdown-link">Education</a></li>
+                            <li><a href="#milestones" class="dropdown-link">Milestones</a></li>
+                            <li><a href="#impact" class="dropdown-link">Impact</a></li>
+                        </ul>
+                    </li>
+
+                    <li><a href="TheTeam.html" class="nav-link">The Team</a></li>
+                    <li><a href="gallery.html" class="nav-link">Gallery</a></li>
+                    <li><a href="market.html" class="nav-link">The Market</a></li>
+                    <li><a href="presentations.html" class="nav-link">Presentations</a></li>
+                    <li><a href="publications.html" class="nav-link">Publications</a></li>
+                </ul>
+            </nav>
+
+            <div class="nav-cta">
+                <a href="contact.html" class="btn btn-header">Contact Us</a>
+            </div>
+
+            <button class="mobile-toggle" aria-label="Open Mobile Menu">
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+            </button>
+        </div>
+    </header>
+
+    <main>
+
+        <section class="hero-video-wrapper" id="heroVideoWrapper">
+            <video class="hero-video-bg hero-bg-video" id="heroVideo" autoplay loop muted playsinline
+                style="transform: scale(1.3);">
+                <source src="assets/videos/Introduction.mov" type="video/mp4">
+                Your browser does not support the video tag.
+            </video>
+
+
+            <div class="hero-video-overlay" id="heroOverlay"></div>
+
+            <div class="container">
+                <div class="hero-content reveal-up">
+                    <h1>Harnessing the Power of Marine Currents.</h1>
+                    <p class="hero-subtitle">Vortex Hydro Power develops a novel, ground-breaking technology, the VIVACE
+                        (Vortex Induced Vibrations for Aquatic Clean Energy) Converter, to extract clean,
+                        predictable energy from river and ocean currents and tides.</p>
+
+                    <div class="hero-buttons">
+                        <a href="gallery.html" class="btn btn-hero">VIEW DEPLOYMENTS</a>
+                        <a href="https://www.youtube.com/watch?v=DybvIZKfoI8" target="_blank" class="btn btn-hero">▶
+                            WATCH NOW</a>
+                    </div>
+                </div>
+
+                <div
+                    style="position: absolute; bottom: 20px; right: 0; max-width: 400px; text-align: right; border-right: 3px solid var(--color-bg-stark); padding-right: 1.5rem; opacity: 0.9;">
+                    <p
+                        style="color: var(--color-bg-stark); font-size: 0.7rem; line-height: 1.5; margin: 0; text-shadow: 0 2px 10px rgba(0,0,0,0.5);">
+                        A spin-off company from the Marine Renewable Energy Laboratory, University of Michigan since
+                        2005 with exclusive rights to VHP for 13 patents from the U.S.A., the EU, and Brazil.
+                    </p>
+                </div>
+            </div>
+
+        </section>
+
+
+
+        <!-- Marquee Ticker -->
+        <div class="marquee-container reveal-up stagger-1">
+            <div class="marquee-content">
+                <div class="marquee-item"><span>✦</span> Clean Energy</div>
+                <div class="marquee-item"><span>✦</span> Biomimetics</div>
+                <div class="marquee-item"><span>✦</span> VIVACE Technology</div>
+                <div class="marquee-item"><span>✦</span> Marine Research</div>
+                <div class="marquee-item"><span>✦</span> No Turbines</div>
+                <!-- Duplicate for seamless loop -->
+                <div class="marquee-item"><span>✦</span> Clean Energy</div>
+                <div class="marquee-item"><span>✦</span> Biomimetics</div>
+                <div class="marquee-item"><span>✦</span> VIVACE Technology</div>
+                <div class="marquee-item"><span>✦</span> Marine Research</div>
+                <div class="marquee-item"><span>✦</span> No Turbines</div>
+            </div>
+        </div>
+
+        <section id="rethinking" class="section-padding bg-light border-top">
+            <div class="container">
+                <div class="grid-asymmetrical">
+                    <div class="sticky-column reveal-up">
+                        <h2>Rethinking Marine Energy.</h2>
+                        <p
+                            style="margin-top: 2.618rem; color: var(--color-text-muted); font-size: 1.618rem; max-width: 500px; line-height: 1.5;">
+                            Why traditional hydro power isn't enough, and how VIVACE changes the game.</p>
+                    </div>
+
+                    <div class="grid-2">
+                        <div class="card reveal-up stagger-1">
+                            <span class="card-icon" style="margin-bottom: 2.618rem;">⚠️</span>
+                            <h3 style="margin-bottom: 1.618rem;">The Problem</h3>
+                            <p style="color: var(--color-text-muted); font-size: 1.125rem; line-height: 1.8;">
+                                Conventional tidal and river turbines require high water speed (over 4 knots=2m/s) to
+                                operate efficiently. Dams and turbines raise several ecosystem concerns such as
+                                high-speed rotating blades, fish and people safety, noise, and aesthetics. Costs of
+                                infrastructure and maintenance add to the problem.</p>
+                        </div>
+
+                        <div class="card reveal-up stagger-2 tmv-card" style="border-color: var(--color-text-main);">
+                            <span class="card-icon"
+                                style="margin-bottom: 2.618rem; color: var(--color-text-main);">🌊</span>
+                            <h3 style="color: var(--color-text-main); margin-bottom: 1.618rem;">The Solution</h3>
+                            <p style="color: var(--color-text-main); font-size: 1.125rem; line-height: 1.8;">VIVACE
+                                greatly expands our ability to produce MHK energy by harnessing flows as
+                                slow as 0.5m/s in an environmentally compatible way. The VIVACE Converter
+                                mimics fish-school dynamics using naturally occurring fluid-structure interaction
+                                phenomena between oscillating cylinders and flows. Oscillations are just 20% faster
+                                than the flow, thereby presenting no danger to people while providing a vortical wake
+                                where fish thrive.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="vivace" class="section-padding border-top">
+            <div class="container grid-asymmetrical reveal-up">
+
+                <div class="sticky-column">
+                    <h2 style="margin-bottom: 1rem;">The VIVACE Converter.</h2>
+                    <p style="font-size: 1.125rem; color: var(--color-text-muted); max-width: 400px;">
+                        Biomimetic engineering designed for maximum efficiency and zero environmental harm.
+                    </p>
+
+                    <div style="margin-top: 4rem; padding-top: 3rem; border-top: 1px solid rgba(13,43,29,0.1);">
+
+                        <p
+                            style="font-size: 1.125rem; color: var(--color-text-main); margin-bottom: 1.5rem; font-weight: 500;">
+                            Ready for commercial deployment? Explore the technical specifications, scalability metrics,
+                            and ROI potential of VIVACE arrays.
+                        </p>
+
+                        <a href="content/CommercialB.pdf" target="_blank" class="btn btn-header"
+                            style="width: 50%; margin-bottom: 1.5rem;">↓ Download Brochure</a>
+
+                        <div style="border-top: 1px dashed rgba(13,43,29,0.15); padding-top: 1.25rem;">
+                            <p style="font-size: 0.95rem; color: var(--color-text-muted); margin-bottom: 0.5rem;">For
+                                engineers, academics, and deep technical data:</p>
+
+                            <a href="contact.html?msg=Hello,%20I%20would%20like%20to%20request%20the%20Technical%20Brochure."
+                                style="color: var(--color-text-main); font-weight: 600; text-decoration: none; font-size: 0.95rem; display: inline-flex; align-items: center; transition: opacity 0.3s ease;"
+                                onmouseover="this.style.opacity='0.7'" onmouseout="this.style.opacity='1'">
+                                📄 Request the Technical Brochure →
+                            </a>
+                        </div>
+
+                    </div>
+                </div>
+                <div class="vivace-bento-grid">
+
+                    <div class="bento-card reveal-up stagger-1">
+                        <span class="bento-icon">🐟</span>
+                        <h4>Biomimetic Engineering</h4>
+                        <p>Designed for maximum efficiency and zero environmental harm, operating safely alongside
+                            marine ecosystems.</p>
+                    </div>
+
+                    <div class="bento-card reveal-up stagger-2">
+                        <span class="bento-icon">⚖️</span>
+                        <h4>Massive Scalability</h4>
+                        <p>Modular design allows deployments ranging from portable, remote river applications (1kW) to
+                            massive, grid-connected ocean arrays (>100kW).</p>
+                    </div>
+
+                    <div class="bento-card reveal-up stagger-3">
+                        <span class="bento-icon">🤖</span>
+                        <h4>Autonomous Operation</h4>
+                        <p>Reduces the need for manual monitoring and inspection, leading to significant cost savings in
+                            labor and operational expenses.</p>
+                    </div>
+
+                    <div class="bento-card reveal-up stagger-4">
+                        <span class="bento-icon">🛠️</span>
+                        <h4>Simplified Maintenance</h4>
+                        <p>Inspection is simple. With very few moving parts, VIVACE dramatically increases durability
+                            and decreases periodic maintenance routines.</p>
+                    </div>
+
+                    <div class="bento-card reveal-up stagger-5">
+                        <span class="bento-icon">📡</span>
+                        <h4>Smart Telemetry</h4>
+                        <p>Optional real-time data collection and processing capabilities for continuous performance
+                            optimization and grid integration.</p>
+                    </div>
+
+                    <div class="bento-card reveal-up stagger-6">
+                        <span class="bento-icon">⚡</span>
+                        <h4>Unmatched Power Density</h4>
+                        <p>VIVACE achieves <strong>602W/m³</strong> (@1.3m/s). For scale, conventional windfarms operate
+                            at 0.01W/m³ (@12m/s), and heavy diesel engines at 25kW/m³.</p>
+                    </div>
+
+                </div>
+        </section>
+
+        <section id="how-it-works" class="section-padding">
+            <div class="container">
+                <div class="editorial-showcase reveal-up">
+
+                    <div class="editorial-image">
+                        <img src="assets/images/labtest.jpg" alt="VHE Lab Testing">
+                        <div class="editorial-overlay"></div>
+                    </div>
+
+                    <div class="editorial-content">
+                        <h2>How It Works.</h2>
+                        <p class="editorial-subtitle">How VIVACE Works to Harness MHK Energy</p>
+
+                        <p>VIVACE utilizes FIO (Flow Induced Oscillation) by creating and amplifying it rather
+                            than suppressing it, which is the traditional goal in engineering to avoid structural
+                            damage.</p>
+                        <p>FIO includes vortex-induced vibrations, galloping and their coexistence. The process
+                            follows these steps:</p>
+
+
+                        <p><b>1 Vortex Shedding:</b> When a current flows around a submerged, elastically
+                            supported cylinder (or an array of them), vortices form and shed alternately above
+                            and below the cylinder.</p>
+
+
+                        <p><b>2 Pressure Imbalance:</b> The alternating shedding of vortices creates a pressure
+                            imbalance, inducing transverse (up-and-down) vibrations.</p>
+
+                        <p><b>3 Mechanical Oscillation:</b> The cylinder, mounted on springs, moves up and
+                            down. This motion is termed Flow-Induced Oscillation (FIO), which includes VIV and
+                            galloping at higher speeds.</p>
+
+                        <p><b>Energy Conversion:</b> The mechanical energy from the oscillation is converted into
+                            electricity by a power take-off (PTO) system, typically through a linear generator or
+                            by driving a rotary generator.</p>
+
+                        <div style="margin-top: 2.5rem;">
+                            <a href="https://magazines.marinelink.com/sname/marinetechnology/202504/#page/58"
+                                target="_blank" class="btn btn-header">Explore Now</a>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <section id="physics" class="section-padding">
+            <div class="container reveal-up">
+                <div class="feature-card-premium">
+                    <div class="card-content">
+                        <h2>Underlying Physics.</h2>
+                        <p>PhD and publication activities focus on the following topics: (1) Enhancement of high damping
+                            VIV and galloping for energy harnessing, (2) expansion of the TrSL3 regime of high lift, (3)
+                            optimal FIO damping for energy harnessing, (4) power take off, (5) high damping VIV
+                            hysteresis...</p>
+                        <p>(6) passive turbulence control for FIO enhancement, (7) fish-biomimetics for energy
+                            harnessing, (8) CFD to visualize the cause of parametric bifurcations and temporal
+                            bi-stabilities, (9) flow past cylinder arrays, (10) adaptive damping, (11) nonlinear spring
+                            and damping models for energy conversion, and (12) synergistic FIO of multiple bodies in
+                            currents.</p>
+                    </div>
+                    <div class="feature-visual">
+                        <img src="assets/images/3.Ready for Ocean Deployment.2025.jpeg" alt="VHE Research Lab"
+                            class="feature-img-asymmetric">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <section id="testing" class="section-padding bg-light border-top">
+            <div class="container">
+                <div class="grid-asymmetrical">
+                    <div class="sticky-column reveal-up">
+                        <h2>Testing.</h2>
+                    </div>
+
+                    <div class="reveal-up stagger-1">
+                        <p
+                            style="font-size: 1.618rem; font-weight: 500; margin-bottom: 3rem; color: var(--color-text-main);">
+                            The MRELab has been conducting fundamental research and testing at various scales and
+                            locations (see <a href="gallery.html"
+                                style="text-decoration: underline; color: var(--color-text-muted);">Gallery</a>):</p>
+
+                        <ul
+                            style="display: grid; gap: 2.618rem; color: var(--color-text-muted); font-size: 1.25rem; border-top: 1px solid rgba(13,43,29,0.1); padding-top: 4rem; margin-bottom: 5rem;">
+                            <li><strong style="color: var(--color-text-main);">Ocean Testing:</strong> By PNNL in March
+                                2025</li>
+                            <li><strong style="color: var(--color-text-main);">River Testing:</strong> In the St Clair
+                                River in Port Huron MI in 2010, 2012, 2016 and in canals in the Netherlands</li>
+                            <li><strong style="color: var(--color-text-main);">Towing Tank Testing:</strong> University
+                                of Michigan, Marine Hydrodynamics Lab.</li>
+                            <li><strong style="color: var(--color-text-main);">Recirculating Channel Testing:</strong>
+                                Fifteen years of testing in a dedicated channel, have generated a large experimental
+                                database by developing a controller-based stiffness and damping system. It emulates
+                                linear and nonlinear models and enables instantaneous parameter setting.</li>
+                            <li><strong style="color: var(--color-text-main);">Dry Testing:</strong> Testing power
+                                conversion with a PTO (Power Take Off) system</li>
+                            <li><strong style="color: var(--color-text-main);">Computational Fluid Dynamics:</strong>
+                                Understanding parametric bifurcations and temporal bi-stabilities</li>
+                        </ul>
+
+                        <div class="card reveal-up stagger-2"
+                            style="background: var(--color-bg-stark); border: 1px solid rgba(13,43,29,0.1); padding: 4rem;">
+                            <p style="color: var(--color-text-muted); font-size: 1.125rem; line-height: 1.8;">Model
+                                parameters include: Reynolds Number Re [8&times;10<sup>3</sup> -
+                                1.5&times;10<sup>5</sup>], mass ratio m* [1.0 - 3.14], current velocity U [0.35 m/s -
+                                1.15 m/s], aspect ratio L/D [6-36], damping ratio [0.02-0.26], and spring stiffness.
+                                Four design parameters for Passive Turbulence Control via surface roughness and three
+                                fish-tail parameters complete the current matrix of parametric tests.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="education" class="section-padding bg-light border-top">
+            <div class="container reveal-up stagger-1">
+                <div class="feature-card-premium">
+                    <div class="feature-visual">
+                        <img src="assets/images/6.TT-Launching2024.06-1-486x864.jpg" alt="VHE Education"
+                            class="feature-img-asymmetric" style="border-radius: 20px 20px 160px 20px;">
+                    </div>
+                    <div class="card-content">
+                        <h2>Education.</h2>
+                        <p>Since the inception of MRELab in the summer of 2005, over 150 students have worked or are
+                            working in the lab at all degree levels: 11 PhDs, 1 PE, 2 MBAs, 5 MEngs, 5 MSEs, and over 50
+                            undergraduates. Also 15 post-doctoral fellows and visiting scholars from around the world
+                            have researched and collaborated in the MRELab.</p>
+                        <p>Researchers study marine hydrodynamics, designing and conducting experiments, boundary
+                            layers, vortex-induced vibration, galloping, laser visualization, energy harnessing, power
+                            take-off, system integration, passive turbulence control, fish-biomimetics, marine renewable
+                            energy, environmental impact of energy harnessing, tech-transfer of an innovative idea,
+                            patenting process.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="milestones" class="section-padding bg-light border-top">
+            <div class="container">
+                <div class="grid-asymmetrical">
+                    <div class="sticky-column reveal-up">
+                        <h2>Milestones.</h2>
+                    </div>
+                    <div class="reveal-up stagger-1">
+                        <p
+                            style="color: var(--color-text-muted); font-size: 1.25rem; line-height: 1.8; margin-bottom: 5rem;">
+                            The underlying physics of VIVACE is very complex. As a reference point of a device
+                            converting energy in flows, is the propeller problem. It is being studied for over 150 years
+                            and consists of fixed geometry and lifting surfaces in steady flow producing steady lift.
+                            VIVACE geometry is changing in real time, components are in FIO, and lift is oscillatory.
+                            Several research breakthroughs have been achieved to reach the current Technology Readiness
+                            Level of TRL7.
+                        </p>
+
+                        <div style="overflow-x: auto;">
+                            <table
+                                style="width: 100%; border-collapse: collapse; text-align: left; font-size: 1.125rem;">
+                                <thead>
+                                    <tr style="border-bottom: 1px solid rgba(13,43,29,0.2);">
+                                        <th
+                                            style="padding: 2rem 0; width: 25%; font-weight: 600; text-transform: uppercase; letter-spacing: 0.05em; color: var(--color-text-main);">
+                                            Date</th>
+                                        <th
+                                            style="padding: 2rem 0; font-weight: 600; text-transform: uppercase; letter-spacing: 0.05em; color: var(--color-text-main);">
+                                            Major Milestones</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr style="border-bottom: 1px solid rgba(13,43,29,0.1); transition: background-color 0.3s ease;"
+                                        onmouseover="this.style.backgroundColor='rgba(13,43,29,0.03)'"
+                                        onmouseout="this.style.backgroundColor='transparent'">
+                                        <td
+                                            style="padding: 2.618rem 0; color: var(--color-text-main); font-weight: 500;">
+                                            2005–06</td>
+                                        <td style="padding: 2.618rem 0; color: var(--color-text-muted);">
+                                            <strong>Invention</strong>; patent application; introduction at the
+                                            OMAE-2006 Conference
+                                        </td>
+                                    </tr>
+                                    <tr style="border-bottom: 1px solid rgba(13,43,29,0.1); transition: background-color 0.3s ease;"
+                                        onmouseover="this.style.backgroundColor='rgba(13,43,29,0.03)'"
+                                        onmouseout="this.style.backgroundColor='transparent'">
+                                        <td
+                                            style="padding: 2.618rem 0; color: var(--color-text-main); font-weight: 500;">
+                                            2006–07</td>
+                                        <td style="padding: 2.618rem 0; color: var(--color-text-muted);"><strong>Proof
+                                                of concept</strong> and MRELab tests</td>
+                                    </tr>
+                                    <tr style="border-bottom: 1px solid rgba(13,43,29,0.1); transition: background-color 0.3s ease;"
+                                        onmouseover="this.style.backgroundColor='rgba(13,43,29,0.03)'"
+                                        onmouseout="this.style.backgroundColor='transparent'">
+                                        <td
+                                            style="padding: 2.618rem 0; color: var(--color-text-main); font-weight: 500;">
+                                            2006–09</td>
+                                        <td style="padding: 2.618rem 0; color: var(--color-text-muted);">Systematic
+                                            <strong>tests in MRELab</strong> on one-cylinder FIOs. Back-to-back VIV and
+                                            galloping enabled <strong>high-response, open-ended RAO</strong>.
+                                        </td>
+                                    </tr>
+                                    <tr style="border-bottom: 1px solid rgba(13,43,29,0.1); transition: background-color 0.3s ease;"
+                                        onmouseover="this.style.backgroundColor='rgba(13,43,29,0.03)'"
+                                        onmouseout="this.style.backgroundColor='transparent'">
+                                        <td
+                                            style="padding: 2.618rem 0; color: var(--color-text-main); font-weight: 500;">
+                                            2008–09</td>
+                                        <td style="padding: 2.618rem 0; color: var(--color-text-muted);"><strong>Towing
+                                                tank tests</strong> (University of Michigan): large cylinders in
+                                            critical and post-critical flows</td>
+                                    </tr>
+                                    <tr style="border-bottom: 1px solid rgba(13,43,29,0.1); transition: background-color 0.3s ease;"
+                                        onmouseover="this.style.backgroundColor='rgba(13,43,29,0.03)'"
+                                        onmouseout="this.style.backgroundColor='transparent'">
+                                        <td
+                                            style="padding: 2.618rem 0; color: var(--color-text-main); font-weight: 500;">
+                                            2009–11</td>
+                                        <td style="padding: 2.618rem 0; color: var(--color-text-muted);">Map of Passive
+                                            Turbulence Control to FIO. Enabled <strong>selective triggering of
+                                                FIO</strong> and early onset of galloping, right after VIV.</td>
+                                    </tr>
+                                    <tr style="border-bottom: 1px solid rgba(13,43,29,0.1); transition: background-color 0.3s ease;"
+                                        onmouseover="this.style.backgroundColor='rgba(13,43,29,0.03)'"
+                                        onmouseout="this.style.backgroundColor='transparent'">
+                                        <td
+                                            style="padding: 2.618rem 0; color: var(--color-text-main); font-weight: 500;">
+                                            Aug. 2010</td>
+                                        <td style="padding: 2.618rem 0; color: var(--color-text-muted);"><strong>First
+                                                field tests</strong> of two horizontal cylinders in tandem in the St.
+                                            Clair River</td>
+                                    </tr>
+                                    <tr style="border-bottom: 1px solid rgba(13,43,29,0.1); transition: background-color 0.3s ease;"
+                                        onmouseover="this.style.backgroundColor='rgba(13,43,29,0.03)'"
+                                        onmouseout="this.style.backgroundColor='transparent'">
+                                        <td
+                                            style="padding: 2.618rem 0; color: var(--color-text-main); font-weight: 500;">
+                                            2009–2015</td>
+                                        <td style="padding: 2.618rem 0; color: var(--color-text-muted);">1st and 2nd
+                                            generation of <strong>Vck controller</strong> emulating damping and spring
+                                        </td>
+                                    </tr>
+                                    <tr style="border-bottom: 1px solid rgba(13,43,29,0.1); transition: background-color 0.3s ease;"
+                                        onmouseover="this.style.backgroundColor='rgba(13,43,29,0.03)'"
+                                        onmouseout="this.style.backgroundColor='transparent'">
+                                        <td
+                                            style="padding: 2.618rem 0; color: var(--color-text-main); font-weight: 500;">
+                                            2011</td>
+                                        <td style="padding: 2.618rem 0; color: var(--color-text-muted);">Galloping
+                                            before VIV desynchronization, with more than <strong>4-diameter
+                                                amplitude</strong></td>
+                                    </tr>
+                                    <tr style="border-bottom: 1px solid rgba(13,43,29,0.1); transition: background-color 0.3s ease;"
+                                        onmouseover="this.style.backgroundColor='rgba(13,43,29,0.03)'"
+                                        onmouseout="this.style.backgroundColor='transparent'">
+                                        <td
+                                            style="padding: 2.618rem 0; color: var(--color-text-main); font-weight: 500;">
+                                            2010–12</td>
+                                        <td style="padding: 2.618rem 0; color: var(--color-text-muted);">Holistic
+                                            approach to studying <strong>multi-body synergistic FIO</strong> in the
+                                            MRELab</td>
+                                    </tr>
+                                    <tr style="border-bottom: 1px solid rgba(13,43,29,0.1); transition: background-color 0.3s ease;"
+                                        onmouseover="this.style.backgroundColor='rgba(13,43,29,0.03)'"
+                                        onmouseout="this.style.backgroundColor='transparent'">
+                                        <td
+                                            style="padding: 2.618rem 0; color: var(--color-text-main); font-weight: 500;">
+                                            2009–13</td>
+                                        <td style="padding: 2.618rem 0; color: var(--color-text-muted);">Developed
+                                            <strong>dedicated CFD codes</strong> (verified and validated) to complement
+                                            experiments and understand interactions between shear layers, vortices, and
+                                            bodies
+                                        </td>
+                                    </tr>
+                                    <tr style="border-bottom: 1px solid rgba(13,43,29,0.1); transition: background-color 0.3s ease;"
+                                        onmouseover="this.style.backgroundColor='rgba(13,43,29,0.03)'"
+                                        onmouseout="this.style.backgroundColor='transparent'">
+                                        <td
+                                            style="padding: 2.618rem 0; color: var(--color-text-main); font-weight: 500;">
+                                            Sep. 2012</td>
+                                        <td style="padding: 2.618rem 0; color: var(--color-text-muted);"><strong>2nd
+                                                field test</strong> of one vertical cylinder in the St. Clair River</td>
+                                    </tr>
+                                    <tr style="border-bottom: 1px solid rgba(13,43,29,0.1); transition: background-color 0.3s ease;"
+                                        onmouseover="this.style.backgroundColor='rgba(13,43,29,0.03)'"
+                                        onmouseout="this.style.backgroundColor='transparent'">
+                                        <td
+                                            style="padding: 2.618rem 0; color: var(--color-text-main); font-weight: 500;">
+                                            Dec. 2012</td>
+                                        <td style="padding: 2.618rem 0; color: var(--color-text-muted);"><strong>3rd
+                                                field test</strong> in canals in The Netherlands with shorter cylinders
+                                            in non-uniform flow</td>
+                                    </tr>
+                                    <tr style="border-bottom: 1px solid rgba(13,43,29,0.1); transition: background-color 0.3s ease;"
+                                        onmouseover="this.style.backgroundColor='rgba(13,43,29,0.03)'"
+                                        onmouseout="this.style.backgroundColor='transparent'">
+                                        <td
+                                            style="padding: 2.618rem 0; color: var(--color-text-main); font-weight: 500;">
+                                            Jan. 2013</td>
+                                        <td style="padding: 2.618rem 0; color: var(--color-text-muted);"><strong>4th
+                                                field test</strong> in canals in The Netherlands with shorter cylinders
+                                            in non-uniform flow</td>
+                                    </tr>
+                                    <tr style="border-bottom: 1px solid rgba(13,43,29,0.1); transition: background-color 0.3s ease;"
+                                        onmouseover="this.style.backgroundColor='rgba(13,43,29,0.03)'"
+                                        onmouseout="this.style.backgroundColor='transparent'">
+                                        <td
+                                            style="padding: 2.618rem 0; color: var(--color-text-main); font-weight: 500;">
+                                            2015</td>
+                                        <td style="padding: 2.618rem 0; color: var(--color-text-muted);">Proved that two
+                                            cylinders in <strong>synergistic FIO</strong> produce 2.7–7.5&times; the
+                                            power of a single isolated cylinder</td>
+                                    </tr>
+                                    <tr style="border-bottom: 1px solid rgba(13,43,29,0.1); transition: background-color 0.3s ease;"
+                                        onmouseover="this.style.backgroundColor='rgba(13,43,29,0.03)'"
+                                        onmouseout="this.style.backgroundColor='transparent'">
+                                        <td
+                                            style="padding: 2.618rem 0; color: var(--color-text-main); font-weight: 500;">
+                                            6/9/2016</td>
+                                        <td style="padding: 2.618rem 0; color: var(--color-text-muted);">Oscylator-4
+                                            tested for <strong>three months in the St. Clair River</strong>. Four
+                                            vertical cylinders in galloping. Proven good durability: TRL6–TRL7</td>
+                                    </tr>
+                                    <tr style="border-bottom: 1px solid rgba(13,43,29,0.1); transition: background-color 0.3s ease;"
+                                        onmouseover="this.style.backgroundColor='rgba(13,43,29,0.03)'"
+                                        onmouseout="this.style.backgroundColor='transparent'">
+                                        <td
+                                            style="padding: 2.618rem 0; color: var(--color-text-main); font-weight: 500;">
+                                            2016</td>
+                                        <td style="padding: 2.618rem 0; color: var(--color-text-muted);"><strong>Three
+                                                cylinders in synergistic FIO</strong> produce 3.4–over 5&times; the
+                                            power of a single isolated cylinder</td>
+                                    </tr>
+                                    <tr style="border-bottom: 1px solid rgba(13,43,29,0.1); transition: background-color 0.3s ease;"
+                                        onmouseover="this.style.backgroundColor='rgba(13,43,29,0.03)'"
+                                        onmouseout="this.style.backgroundColor='transparent'">
+                                        <td
+                                            style="padding: 2.618rem 0; color: var(--color-text-main); font-weight: 500;">
+                                            2015–17</td>
+                                        <td style="padding: 2.618rem 0; color: var(--color-text-muted);">Achieved
+                                            fluid–structure–space interaction to make <strong>VIVACE a real 3-D
+                                                converter</strong> with a high power-to-volume ratio</td>
+                                    </tr>
+                                    <tr style="border-bottom: 1px solid rgba(13,43,29,0.1); transition: background-color 0.3s ease;"
+                                        onmouseover="this.style.backgroundColor='rgba(13,43,29,0.03)'"
+                                        onmouseout="this.style.backgroundColor='transparent'">
+                                        <td
+                                            style="padding: 2.618rem 0; color: var(--color-text-main); font-weight: 500;">
+                                            2019</td>
+                                        <td style="padding: 2.618rem 0; color: var(--color-text-muted);">Introduced
+                                            <strong>adaptive nonlinear damping</strong> control for harnessing energy;
+                                            up to 94% increase in efficiency
+                                        </td>
+                                    </tr>
+                                    <tr style="border-bottom: 1px solid rgba(13,43,29,0.1); transition: background-color 0.3s ease;"
+                                        onmouseover="this.style.backgroundColor='rgba(13,43,29,0.03)'"
+                                        onmouseout="this.style.backgroundColor='transparent'">
+                                        <td
+                                            style="padding: 2.618rem 0; color: var(--color-text-main); font-weight: 500;">
+                                            2019</td>
+                                        <td style="padding: 2.618rem 0; color: var(--color-text-muted);"><strong>Eigen
+                                                solution</strong> at the fluid–structure interface; OMAE-2019</td>
+                                    </tr>
+                                    <tr style="border-bottom: 1px solid rgba(13,43,29,0.1); transition: background-color 0.3s ease;"
+                                        onmouseover="this.style.backgroundColor='rgba(13,43,29,0.03)'"
+                                        onmouseout="this.style.backgroundColor='transparent'">
+                                        <td
+                                            style="padding: 2.618rem 0; color: var(--color-text-main); font-weight: 500;">
+                                            2020</td>
+                                        <td style="padding: 2.618rem 0; color: var(--color-text-muted);">Operation in
+                                            very slow flows (0.2 m/s) and in turbulent flows by redesigning turbulence
+                                            stimulation</td>
+                                    </tr>
+                                    <tr style="border-bottom: 1px solid rgba(13,43,29,0.1); transition: background-color 0.3s ease;"
+                                        onmouseover="this.style.backgroundColor='rgba(13,43,29,0.03)'"
+                                        onmouseout="this.style.backgroundColor='transparent'">
+                                        <td
+                                            style="padding: 2.618rem 0; color: var(--color-text-main); font-weight: 500;">
+                                            2021</td>
+                                        <td style="padding: 2.618rem 0; color: var(--color-text-muted);">Identified
+                                            optimal power oscillation modes. Managed to <strong>trigger optimal
+                                                modes</strong> by matching fish undulation shapes.</td>
+                                    </tr>
+                                    <tr style="border-bottom: 1px solid rgba(13,43,29,0.1); transition: background-color 0.3s ease;"
+                                        onmouseover="this.style.backgroundColor='rgba(13,43,29,0.03)'"
+                                        onmouseout="this.style.backgroundColor='transparent'">
+                                        <td
+                                            style="padding: 2.618rem 0; color: var(--color-text-main); font-weight: 500;">
+                                            2021</td>
+                                        <td style="padding: 2.618rem 0; color: var(--color-text-muted);">Redesigned
+                                            VIVACE to harness energy from <strong>both currents and waves</strong></td>
+                                    </tr>
+                                    <tr style="border-bottom: 1px solid rgba(13,43,29,0.1); transition: background-color 0.3s ease;"
+                                        onmouseover="this.style.backgroundColor='rgba(13,43,29,0.03)'"
+                                        onmouseout="this.style.backgroundColor='transparent'">
+                                        <td
+                                            style="padding: 2.618rem 0; color: var(--color-text-main); font-weight: 500;">
+                                            2022</td>
+                                        <td style="padding: 2.618rem 0; color: var(--color-text-muted);">Adaptive
+                                            damping enabling fish kinematics for maximum energy conversion without
+                                            control</td>
+                                    </tr>
+                                    <tr style="border-bottom: 1px solid rgba(13,43,29,0.1); transition: background-color 0.3s ease;"
+                                        onmouseover="this.style.backgroundColor='rgba(13,43,29,0.03)'"
+                                        onmouseout="this.style.backgroundColor='transparent'">
+                                        <td
+                                            style="padding: 2.618rem 0; color: var(--color-text-main); font-weight: 500;">
+                                            2023</td>
+                                        <td style="padding: 2.618rem 0; color: var(--color-text-muted);">Complete dry
+                                            testing with 1-4 oscillators and PTO</td>
+                                    </tr>
+                                    <tr style="border-bottom: 1px solid rgba(13,43,29,0.1); transition: background-color 0.3s ease;"
+                                        onmouseover="this.style.backgroundColor='rgba(13,43,29,0.03)'"
+                                        onmouseout="this.style.backgroundColor='transparent'">
+                                        <td
+                                            style="padding: 2.618rem 0; color: var(--color-text-main); font-weight: 500;">
+                                            2024</td>
+                                        <td style="padding: 2.618rem 0; color: var(--color-text-muted);">Complete towing
+                                            tank testing at UofM with 1-4 oscillators and PTO</td>
+                                    </tr>
+                                    <tr>
+                                        <td
+                                            style="padding: 2.618rem 0; color: var(--color-text-main); font-weight: 500;">
+                                            2025</td>
+                                        <td style="padding: 2.618rem 0; color: var(--color-text-muted);">Ocean testing
+                                            by PNNL (Pacific Northwest National Lab) of DOE</td>
+                                        << /tr>
+                                </tbody>
+                            </table>
+                        </div>
+
+                        <div class="milestone-artifact-card reveal-up stagger-2">
+                            <div class="artifact-info">
+                                <div class="artifact-icon">
+                                    📽️
+                                </div>
+                                <div class="artifact-text">
+                                    <h4>Historical Development Archive</h4>
+                                    <p>Download the presentation deck featuring early conceptual testing and historic
+                                        video slides.</p>
+                                </div>
+                            </div>
+
+                            <a href="content/Historical Video slide.pptx" class="btn btn-header" target="_blank"
+                                style="padding: 0.85rem 2rem;">
+                                ↓ Download PPT
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="impact" class="section-padding">
+
+            <div class="container reveal-up stagger-2">
+                <div class="feature-card-premium">
+                    <div class="card-content">
+                        <h2>Impact.</h2>
+                        <p>The VIVACE Converter pioneered the research and development of harnessing Marine Hydrokinetic
+                            energy from slow currents, rivers, and tides <strong>without using blades, rotors, or
+                                dams</strong>. VIVACE works efficiently in high speeds as well because its underlying
+                            physics is highly scalable.</p>
+                        <p>It is environmentally friendly as it mimics fish-school dynamics without enforcing the
+                            complexity of fish kinematics. Cylinders move quietly and slowly (20% faster than the flow).
+                            It receives regularly invitations from communities for deployment.</p>
+                    </div>
+                    <div class="feature-visual">
+                        <img src="assets/images/1.Transportation.2025.jpeg" alt="VIVACE Impact"
+                            class="feature-img-asymmetric">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <section class="section-padding bg-light border-top text-center">
+            <div class="container max-w-md max-w-center reveal-up">
+                <h2 style="margin-bottom: 2.618rem;">Ready to Partner with Vortex?</h2>
+                <p style="margin-bottom: 5rem; font-size: 1.618rem; color: var(--color-text-muted); line-height: 1.6;">
+                    Join us in pioneering the next generation of marine renewable energy. Reach out for deployment
+                    inquiries or research collaborations.</p>
+
+                <div class="hero-buttons" style="display: flex; gap: 2rem; justify-content: center; flex-wrap: wrap;">
+                    <a href="contact.html" class="btn btn-header">Contact Our Team</a>
+
+                    <a href="faqs.html" class="btn"
+                        style="color: var(--color-text-main); border-color: var(--color-text-main); background-color: transparent;">FAQs</a>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-grid">
+
+                <div class="footer-brand reveal-up">
+                    <span class="brand-text" style="color: var(--color-bg-stark); font-size: 1.618rem;">Vortex Hydro
+                        Energy</span>
+                    <p>Pioneering marine renewable energy research through biomimetic VIVACE technology.</p>
+                </div>
+
+                <div class="footer-links reveal-up stagger-1">
+                    <h4>Company</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="TheTeam.html">The Team</a></li>
+                        <li><a href="gallery.html">Gallery</a></li>
+                        <li><a href="presentations.html">Presentations</a></li>
+                        <li><a href="publications.html">Publications</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-contact reveal-up stagger-2">
+                    <h4>Contact Us</h4>
+                    <p>Contact@Vortexhydropower.us</p>
+                    <p>+1 (734) 223-4223</p>
+                    <a href="contact.html"
+                        style="margin-top: 2rem; display: inline-block; font-weight: 600; text-transform: uppercase; font-size: 1.125rem; color: var(--color-bg-stark); position: relative; padding-bottom: 0.25rem;">Get
+                        in Touch →</a>
+                </div>
+
+            </div>
+
+            <div class="footer-bottom reveal-up">
+                <div class="copyright-group" style="display: flex; flex-direction: column; gap: 0.5rem;">
+                    <p style="margin: 0;">&copy; 2021 - to date Vortex Hydro Power, LLC</p>
+                    <p style="margin: 0;">&copy; 2013 - 2020 Vortex Hydro Energy, Inc</p>
+                </div>
+
+                <p style="opacity: 100%; font-weight: 100%; margin-top: 1px; align-self: flex-end;">Powered By NOIR
+                    Global.
+                </p>
+            </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <button id="backToTop" class="back-to-top" aria-label="Back to top">↑</button>
+</body>
+
+</html>
